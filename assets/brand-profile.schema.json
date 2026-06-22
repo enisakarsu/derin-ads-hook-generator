@@ -1,0 +1,19 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "derin-ads brand profile",
+  "type": "object",
+  "required": ["brand_name", "language", "target_audience", "services", "cta"],
+  "properties": {
+    "brand_name": { "type": "string", "description": "Company / brand name" },
+    "industry": { "type": "string", "description": "Sector the brand operates in" },
+    "language": { "type": "string", "description": "Primary output language, e.g. 'tr', 'en'" },
+    "target_audience": { "type": "string", "description": "Who buys — be specific" },
+    "services": { "type": "array", "items": { "type": "string" }, "description": "What the brand sells" },
+    "value_props": { "type": "array", "items": { "type": "string" }, "description": "Concrete differentiators / proof points" },
+    "tone": { "type": "string", "description": "Voice, e.g. warm, authoritative, playful" },
+    "offer": { "type": ["string", "null"], "description": "Lead magnet / CTA hook, e.g. 'free 30-min consultation'" },
+    "cta": { "type": "string", "description": "Primary action + channel, e.g. 'DM us', 'book a call'" },
+    "pain_points": { "type": "array", "items": { "type": "string" }, "description": "Problems the audience feels" },
+    "source_url": { "type": "string", "description": "Website the profile was extracted from" }
+  }
+}
